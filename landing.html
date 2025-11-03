@@ -1,0 +1,613 @@
+<!doctype html>
+<html lang="es" data-bs-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  
+  <title>5° Congreso de Ingenierías 2025 · UDL</title>
+  
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  
+  <style>
+    .carousel-item img {
+      object-fit: cover;
+      height: 60vh; 
+      min-height: 400px;
+      overflow: hidden;
+    }
+    .speaker-img {
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+    }
+    .card-img-top {
+      height: 200px;
+      object-fit: cover;
+    }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold" href="#">5° Congreso de Ingenierías 2025</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="offcanvas" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-label="Abrir menú">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    
+    <div class="offcanvas offcanvas-end" tabindex="-1" id="mainMenu">
+      <div class="offcanvas-header">
+        <h5 class="offcanvas-title">Menú</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+      </div>
+      <div class="offcanvas-body">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#hero">Inicio</a></li>
+          <li class="nav-item"><a class="nav-link" href="#charlas">Charlas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#agenda">Agenda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#speakers">Speakers</a></li>
+          <li class="nav-item"><a class="nav-link" href="#galeria-eventos">Galería</a></li>
+          <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          <li class="nav-item"><a class="nav-link" href="#registro">Registro</a></li>
+        </ul>
+        <div class="ms-lg-3 mt-3 mt-lg-0 d-flex gap-2">
+        </div>
+      </div>
+    </div>
+  </div>
+</nav>
+
+<section id="hero" class="d-flex align-items-center" style="background-image: url('img/hero-placeholder.jpg'); background-size: cover; background-position: center; min-height: 70vh;">
+  <div class="container">
+    <div class="row">
+      <div class="col-12 col-md-8 col-lg-6">
+        <h1 class="display-4 fw-bold">Inteligencia, Diseño y Colaboración</h1>
+        <p class="lead fs-4">Conferencias, talleres y networking para las ingenierías del futuro.</p>
+        <div class="d-flex gap-2 mt-4">
+          <a href="#registro" class="btn btn-primary btn-lg">Regístrate ahora</a>
+          <a href="#agenda" class="btn btn-outline-primary btn-lg">Ver Agenda</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="charlas" class="py-5">
+  <div class="container">
+    <h2 class="mb-4">Actividades del Evento</h2>
+    <div class="row row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="img/colin.jpeg" class="card-img-top" alt="IA Industrial Cibersegura">
+          <div class="card-body">
+            <h5 class="card-title">IA Industrial Cibersegura</h5>
+            <p class="card-text">Ing. Oscar Colin Cortes</p>
+            <span class="badge text-bg-primary">Conferencia</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 pb-3">
+            <small class="text-muted">Cybersecurity Leader (America´s) SIEMENS</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="img/coxca.jpeg" class="card-img-top" alt="Inspekto">
+          <div class="card-body">
+            <h5 class="card-title">Inspekto: Inteligencia Artificial con ADN Industria</h5>
+            <p class="card-text">Gilberto Coxca</p>
+            <span class="badge text-bg-primary">Conferencia</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 pb-3">
+            <small class="text-muted">Siemens Factory Automation</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="img/sanchez.jpeg" class="card-img-top" alt="Robots Colaborativos">
+          <div class="card-body">
+            <h5 class="card-title">Robots Colaborativos</h5>
+            <p class="card-text">Billy Sánchez Olivares</p>
+            <span class="badge text-bg-primary">Conferencia</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 pb-3">
+            <small class="text-muted">Project Manager Comercial Robótica León GUREGO</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="img/martinez.jpeg" class="card-img-top" alt="SolidWorks">
+          <div class="card-body">
+            <h5 class="card-title">Simulación con SolidWorks</h5>
+            <p class="card-text">Hugo Martínez Zepeda</p>
+            <span class="badge text-bg-success">Taller</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 pb-3">
+            <small class="text-muted">CRE Aplication Engineer Mexico & Latam VIAS 3D</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="img/macias.jpeg" class="card-img-top" alt="Ciencia de Datos">
+          <div class="card-body">
+            <h5 class="card-title">Ciencia de Datos</h5>
+            <p class="card-text">Dr. Ricardo Macías Jamaica</p>
+            <span class="badge text-bg-success">Taller</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 pb-3">
+            <small class="text-muted">Departamento de Ingeniería Química TECNM- Campus Celaya</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="img/ferro.jpeg" class="card-img-top" alt="Introducción a las Neuronas Artificiales">
+          <div class="card-body">
+            <h5 class="card-title">Una Introducción a las Neuronas Artificiales</h5>
+            <p class="card-text">Ing. Rodolfo Ferro</p>
+            <span class="badge text-bg-success">Taller</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 pb-3">
+            <small class="text-muted">Desarrollador de Inteligencia Artificial y Block Chain GameCoder Studios</small>
+          </div>
+        </div>
+      </div>
+
+      <div class="col">
+        <div class="card h-100 shadow-sm">
+          <img src="img/alvarez.jpeg" class="card-img-top" alt="Manufactura Aditiva">
+          <div class="card-body">
+            <h5 class="card-title">Manufactura Aditiva</h5>
+            <p class="card-text">Ing. José Emmanuel Álvarez Camarena</p>
+            <span class="badge text-bg-success">Taller</span>
+          </div>
+          <div class="card-footer bg-transparent border-0 pb-3">
+            <small class="text-muted">Ingeniero de Proyecto Tecnología a Bordo Flecha Amarilla</small>
+          </div>
+        </div>
+      </div>
+
+    </div> </div> </section>
+
+<section id="agenda" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="mb-4">Agenda del Evento</h2>
+    <div class="accordion" id="agendaAcc">
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingPrograma">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapsePrograma" aria-expanded="true" aria-controls="collapsePrograma">
+            Programa General (Horarios)
+          </button>
+        </h2>
+        <div id="collapsePrograma" class="accordion-collapse collapse show" aria-labelledby="headingPrograma" data-bs-parent="#agendaAcc">
+          <div class="accordion-body">
+            <ul class="list-group">
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                7:00 - 7:30 <span class="badge text-bg-secondary rounded-pill">Registro</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                7:45 - 8:00 <span class="badge text-bg-secondary rounded-pill">Inauguración</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                8:00 - 8:45 <span class="badge text-bg-primary rounded-pill">Conferencia 1</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                9:00 - 9:30 <span class="badge text-bg-light text-dark rounded-pill">Desayuno</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                9:45 - 10:30 <span class="badge text-bg-primary rounded-pill">Conferencia 2</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                10:45 - 11:30 <span class="badge text-bg-primary rounded-pill">Conferencia 3</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                11:45 - 12:15 <span class="badge text-bg-light text-dark rounded-pill">Receso</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                12:15 - 14:00 <span class="badge text-bg-success rounded-pill">Talleres Simultáneos</span>
+              </li>
+              <li class="list-group-item d-flex justify-content-between align-items-center">
+                14:00 - 14:30 <span class="badge text-bg-secondary rounded-pill">Clausura y Rifa</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingConferencias">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseConferencias" aria-expanded="false" aria-controls="collapseConferencias">
+            Detalle de Conferencias
+          </button>
+        </h2>
+        <div id="collapseConferencias" class="accordion-collapse collapse" aria-labelledby="headingConferencias" data-bs-parent="#agendaAcc">
+          <div class="accordion-body">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item"><strong>IA Industrial Cibersegura</strong> - Ing. Oscar Colin Cortes</li>
+              <li class="list-group-item"><strong>Inspekto: Inteligencia Artificial con ADN Industria</strong> - Gilberto Coxca</li>
+              <li class="list-group-item"><strong>Robots Colaborativos</strong> - Billy Sánchez Olivares</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header" id="headingTalleres">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTalleres" aria-expanded="false" aria-controls="collapseTalleres">
+            Detalle de Talleres
+          </button>
+        </h2>
+        <div id="collapseTalleres" class="accordion-collapse collapse" aria-labelledby="headingTalleres" data-bs-parent="#agendaAcc">
+          <div class="accordion-body">
+            <ul class="list-group list-group-flush">
+              <li class="list-group-item"><strong>Simulación con SolidWorks</strong> - Hugo Martínez Zepeda</li>
+              <li class="list-group-item"><strong>Ciencia de Datos</strong> - Dr. Ricardo Macías Jamaica</li>
+              <li class="list-group-item"><strong>Una Introducción a las Neuronas Artificiales</strong> - Ing. Rodolfo Ferro</li>
+              <li class="list-group-item"><strong>Manufactura Aditiva</strong> - Ing. José Emmanuel Álvarez Camarena</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="speakers" class="py-5">
+  <div class="container">
+    <h2 class="mb-4">Ponentes e Instructores</h2>
+    <div class="list-group shadow">
+
+      <div class="list-group-item list-group-item-action d-flex flex-column flex-md-row gap-3 py-3">
+        <img src="img/colin.jpeg" alt="Ing. Oscar Colin Cortes" class="rounded-circle speaker-img d-none d-md-block">
+        <div class="d-flex flex-column w-100">
+          <div class="d-flex justify-content-between w-100">
+            <h5 class="mb-1">Ing. Oscar Colin Cortes</h5>
+            <span class="badge text-bg-primary align-self-start">Conferencista</span>
+          </div>
+          <p class="mb-1 opacity-75">Cybersecurity Leader (America´s) SIEMENS</p>
+        </div>
+      </div>
+
+      <div class="list-group-item list-group-item-action d-flex flex-column flex-md-row gap-3 py-3">
+        <img src="img/coxca.jpeg" alt="Gilberto Coxca" class="rounded-circle speaker-img d-none d-md-block">
+        <div class="d-flex flex-column w-100">
+          <div class="d-flex justify-content-between w-100">
+            <h5 class="mb-1">Gilberto Coxca</h5>
+            <span class="badge text-bg-primary align-self-start">Conferencista</span>
+          </div>
+          <p class="mb-1 opacity-75">Siemens Factory Automation</p>
+        </div>
+      </div>
+
+      <div class="list-group-item list-group-item-action d-flex flex-column flex-md-row gap-3 py-3">
+        <img src="img/sanchez.jpeg" alt="Billy Sánchez Olivares" class="rounded-circle speaker-img d-none d-md-block">
+        <div class="d-flex flex-column w-100">
+          <div class="d-flex justify-content-between w-100">
+            <h5 class="mb-1">Billy Sánchez Olivares</h5>
+            <span class="badge text-bg-primary align-self-start">Conferencista</span>
+          </div>
+          <p class="mb-1 opacity-75">Project Manager Comercial Robótica León GUREGO</p>
+        </div>
+      </div>
+
+      <div class="list-group-item list-group-item-action d-flex flex-column flex-md-row gap-3 py-3">
+        <img src="img/martinez.jpeg" alt="Hugo Martínez Zepeda" class="rounded-circle speaker-img d-none d-md-block">
+        <div class="d-flex flex-column w-100">
+          <div class="d-flex justify-content-between w-100">
+            <h5 class="mb-1">Hugo Martínez Zepeda</h5>
+            <span class="badge text-bg-success align-self-start">Tallerista</span>
+          </div>
+          <p class="mb-1 opacity-75">CRE Aplication Engineer Mexico & Latam VIAS 3D</p>
+        </div>
+      </div>
+
+      <div class="list-group-item list-group-item-action d-flex flex-column flex-md-row gap-3 py-3">
+        <img src="img/macias.jpeg" alt="Dr. Ricardo Macías Jamaica" class="rounded-circle speaker-img d-none d-md-block">
+        <div class="d-flex flex-column w-100">
+          <div class="d-flex justify-content-between w-100">
+            <h5 class="mb-1">Dr. Ricardo Macías Jamaica</h5>
+            <span class="badge text-bg-success align-self-start">Tallerista</span>
+          </div>
+          <p class="mb-1 opacity-75">Departamento de Ingeniería Química TECNM- Campus Celaya</p>
+        </div>
+      </div>
+
+      <div class="list-group-item list-group-item-action d-flex flex-column flex-md-row gap-3 py-3">
+        <img src="img/ferro.jpeg" alt="Ing. Rodolfo Ferro" class="rounded-circle speaker-img d-none d-md-block">
+        <div class="d-flex flex-column w-100">
+          <div class="d-flex justify-content-between w-100">
+            <h5 class="mb-1">Ing. Rodolfo Ferro</h5>
+            <span class="badge text-bg-success align-self-start">Tallerista</span>
+          </div>
+          <p class="mb-1 opacity-75">Desarrollador de Inteligencia Artificial y Block Chain GameCoder Studios</p>
+        </div>
+      </div>
+
+      <div class="list-group-item list-group-item-action d-flex flex-column flex-md-row gap-3 py-3">
+        <img src="img/alvarez.jpeg" alt="Ing. José Emmanuel Álvarez Camarena" class="rounded-circle speaker-img d-none d-md-block">
+        <div class="d-flex flex-column w-100">
+          <div class="d-flex justify-content-between w-100">
+            <h5 class="mb-1">Ing. José Emmanuel Álvarez Camarena</h5>
+            <span class="badge text-bg-success align-self-start">Tallerista</span>
+          </div>
+          <p class="mb-1 opacity-75">Ingeniero de Proyecto Tecnología a Bordo Flecha Amarilla</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="galeria-eventos" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="mb-4">Eventos Anteriores</h2>
+    <div id="galeria" class="carousel slide" data-bs-ride="carousel">
+      
+      <div class="carousel-indicators">
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="1" aria-label="Slide 2"></button>
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="2" aria-label="Slide 3"></button>
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="3" aria-label="Slide 4"></button>
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="4" aria-label="Slide 5"></button>
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="5" aria-label="Slide 6"></button>
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="6" aria-label="Slide 7"></button>
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="7" aria-label="Slide 8"></button>
+        <button type="button" data-bs-target="#galeria" data-bs-slide-to="8" aria-label="Slide 9"></button>
+      </div>
+
+      <div class="carousel-inner rounded shadow">
+        <div class="carousel-item active">
+          <img src="img/foto_segundo_congreso_1.jpeg" class="d-block w-100" alt="Foto evento anterior 1">
+        </div>
+        <div class="carousel-item">
+          <img src="img/foto_segundo_congreso_2.jpeg" class="d-block w-100" alt="Foto evento anterior 2">
+        </div>
+        <div class="carousel-item">
+          <img src="img/foto_segundo_congreso_4.jpeg" class="d-block w-100" alt="Foto evento anterior 3">
+        </div>
+        <div class="carousel-item">
+          <img src="img/foto_segundo_congreso_5.jpeg" class="d-block w-100" alt="Foto evento anterior 4">
+        </div>
+        <div class="carousel-item">
+          <img src="img/foto_segundo_congreso_6.jpeg" class="d-block w-100" alt="Foto evento anterior 5">
+        </div>
+        <div class="carousel-item">
+          <img src="img/foto_segundo_congreso_8.jpeg" class="d-block w-100" alt="Foto evento anterior 6">
+        </div>
+        <div class="carousel-item">
+          <img src="img/foto_segundo_congreso_9.jpeg" class="d-block w-100" alt="Foto evento anterior 7">
+        </div>
+        <div class="carousel-item">
+          <img src="img/foto_segundo_congreso_10.jpeg" class="d-block w-100" alt="Foto evento anterior 8">
+        </div>
+        <div class="carousel-item">
+          <img src="img/foto_segundo_congreso_12.jpeg" class="d-block w-100" alt="Foto evento anterior 9">
+        </div>
+      </div>
+      
+      <button class="carousel-control-prev" type="button" data-bs-target="#galeria" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#galeria" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+      </button>
+    </div>
+  </div>
+</section>
+
+<section id="registro" class="py-5">
+  <div class="container">
+    <h2 class="mb-4">Registro</h2>
+    <p class="lead mb-4">Asegura tu lugar en el congreso. ¡Es gratis!</p>
+    
+    <form id="registroForm" class="row g-3 needs-validation" novalidate>
+      <div class="col-md-6">
+        <label for="regNombre" class="form-label">Nombre(s)</label>
+        <input type="text" class="form-control" id="regNombre" required>
+        <div class="invalid-feedback">Ingresa tu nombre.</div>
+      </div>
+      <div class="col-md-6">
+        <label for="regApellido" class="form-label">Apellidos</label>
+        <input type="text" class="form-control" id="regApellido" required>
+        <div class="invalid-feedback">Ingresa tus apellidos.</div>
+      </div>
+      <div class="col-md-12">
+        <label for="regEmail" class="form-label">Correo Electrónico</label>
+        <input type="email" class="form-control" id="regEmail" placeholder="tu@correo.com" required>
+        <div class="invalid-feedback">Por favor, ingresa un correo válido.</div>
+      </div>
+      <div class="col-md-7">
+        <label for="regCarrera" class="form-label">Carrera</label>
+        <select class="form-select" id="regCarrera" required>
+          <option value="" selected disabled>-- Selecciona tu carrera --</option>
+          <option value="electromecanica">Ingeniería Electromecánica Industrial</option>
+          <option value="computacion">Ingeniería en Computación</option>
+          <option value="mecatronica">Ingeniería en Mecatrónica</option>
+          <option value="otra">Otra</option>
+        </select>
+        <div class="invalid-feedback">Selecciona tu carrera.</div>
+      </div>
+      <div class="col-md-5">
+        <label for="regPlantel" class="form-label">Plantel (León)</label>
+        <select class="form-select" id="regPlantel" required>
+          <option value="" selected disabled>-- Selecciona tu plantel --</option>
+          <option value="paraisos">Paraísos</option>
+          <option value="hilario-medina">Hilario Medina</option>
+          <option value="torres-landa">Torres Landa</option>
+          <option value="otro-leon">Otro (León)</option>
+          <option value="externo">Externo / Otro</option>
+        </select>
+        <div class="invalid-feedback">Selecciona tu plantel.</div>
+      </div>
+      <div class="col-12 mt-4">
+        <button class="btn btn-success btn-lg" type="submit">Finalizar Registro</button>
+      </div>
+    </form>
+
+    <div class="toast-container position-fixed bottom-0 end-0 p-3">
+      <div id="toastOk" class="toast" role="alert" aria-live="assertive" aria-atomic="true">
+        <div class="toast-header bg-success text-white">
+          <i class="bi bi-check-circle-fill me-2"></i>
+          <strong class="me-auto">Registro Exitoso</strong>
+          <small>Justo ahora</small>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="toast" aria-label="Cerrar"></button>
+        </div>
+        <div class="toast-body">
+          ¡Gracias! Tus datos han sido enviados correctamente.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="py-5 bg-light">
+  <div class="container">
+    <h2 class="mb-4">Preguntas Frecuentes (FAQ)</h2>
+    <div class="accordion" id="faqAccordion">
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#faq-1" aria-expanded="true">
+            ¿El congreso tiene algún costo?
+          </button>
+        </h2>
+        <div id="faq-1" class="accordion-collapse collapse show" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            No, el acceso a todas las conferencias y talleres es <strong>completamente gratuito</strong>, pero requiere registro previo.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-2">
+            ¿Debo llevar mi propia laptop para los talleres?
+          </button>
+        </h2>
+        <div id="faq-2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sí, para los talleres (SolidWorks, Ciencia de Datos, Neuronas Artificiales) es <strong>indispensable</strong> traer tu propio equipo de cómputo.
+          </div>
+        </div>
+      </div>
+      <div class="accordion-item">
+        <h2 class="accordion-header">
+          <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq-3">
+            ¿Habrá constancia de participación?
+          </button>
+        </h2>
+        <div id="faq-3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+          <div class="accordion-body">
+            Sí, se entregará una constancia digital a todos los asistentes que completen el registro de entrada y salida del evento.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="cta-final" class="py-5 text-center bg-dark text-white">
+  <div class="container">
+    <h2 class="display-6 fw-bold">No te quedes fuera</h2>
+    <p class="lead">Quedan pocos lugares disponibles para los talleres.</p>
+    <button type="button" class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalConfirmacion">
+      <i class="bi bi-box-arrow-in-right me-2"></i>
+      ¡Me quiero registrar!
+    </button>
+  </div>
+</section>
+
+<footer class="py-4 bg-body-tertiary">
+  <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center">
+    <nav aria-label="breadcrumb" class="mb-2 mb-md-0">
+      <ol class="breadcrumb mb-0">
+        <li class="breadcrumb-item"><a href="#hero">Inicio</a></li>
+        <li class="breadcrumb-item"><a href="#agenda">Agenda</a></li>
+        <li class="breadcrumb-item active" aria-current="page">Registro</li>
+      </ol>
+    </nav>
+    <small class="text-muted">© 2025 · 5° Congreso de Ingenierías UDL</small>
+  </div>
+</footer>
+
+<div class="modal fade" id="modalConfirmacion" tabindex="-1" aria-labelledby="modalLabel" aria-hidden="true">
+  <div class="modal-dialog modal-dialog-centered">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title" id="modalLabel">Confirmación de Registro</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+      </div>
+      <div class="modal-body">
+        <p>Estás a punto de ser redirigido a la sección de registro.</p>
+        <p>¿Deseas continuar?</p>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+        <a href="#registro" class="btn btn-primary" data-bs-dismiss="modal">Sí, llevarme al registro</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal fade" id="modalCharla" tabindex="-1" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Detalles de la charla</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+      </div>
+      <div class="modal-body">
+        Info ampliada de la charla seleccionada...
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary" data-bs-dismiss="modal">Entendido</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script defer src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+(() => {
+  'use strict'; 
+
+  const form = document.getElementById('registroForm');
+  const toastEl = document.getElementById('toastOk');
+  const toast = toastEl ? new bootstrap.Toast(toastEl) : null;
+
+  form?.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!form.checkValidity()) {
+      event.stopPropagation();
+    } 
+    else {
+      toast?.show(); 
+      form.reset(); 
+      form.classList.remove('was-validated'); 
+    }
+    form.classList.add('was-validated');
+  }, false);
+
+  const btnTheme = document.getElementById('toggleTheme');
+  btnTheme?.addEventListener('click', () => {
+    const html = document.documentElement;
+    const currentTheme = html.getAttribute('data-bs-theme');
+    
+    if (currentTheme === 'light') {
+      html.setAttribute('data-bs-theme', 'dark');
+      btnTheme.textContent = 'Modo claro';
+    } else {
+      html.setAttribute('data-bs-theme', 'light');
+      btnTheme.textContent = 'Modo oscuro';
+    }
+  });
+})();
+</script>
+</body>
+</html>
